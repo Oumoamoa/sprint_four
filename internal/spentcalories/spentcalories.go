@@ -84,7 +84,7 @@ func TrainingInfo(data string, weight, height float64) (string, error) {
 		}
 		return fmt.Sprintf("Тип тренировки: %s\nДлительность: %.2f ч.\nДистанция: %.2f км.\nСкорость: %.2f км/ч\nСожгли калорий: %.2f\n", action, actionTime.Hours(), distance(steps, height), meanSpeed(steps, height, actionTime), callories), nil
 	default:
-		return "", errors.New("invalid type of training")
+		return "", errors.New("неизвестный тип тренировки")
 	}
 
 }
