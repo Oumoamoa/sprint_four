@@ -1,0 +1,11 @@
+# macOS system files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+.golangci.yml
+
